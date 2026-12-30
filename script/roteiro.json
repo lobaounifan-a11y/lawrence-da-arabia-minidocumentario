@@ -1,0 +1,56 @@
+{
+ "speakers": {"lobao": {"name": "Professor Lobão", "voice": "pm_alex", "speed": 1.02},
+              "rocha": {"name": "Professor Rocha", "voice": "pm_santa", "speed": 0.98}},
+ "scenes": [
+  {"id": "s1", "title": "Abertura", "pre": 5.0, "post": 5.2, "lines": [
+   ["lobao", "Imagine lutar pela liberdade do seu povo, acreditando que conquistará a independência, enquanto grandes potências negociam secretamente o futuro do seu território."],
+   ["rocha", "Essa história aconteceu durante a Primeira Guerra Mundial e foi retratada em um dos maiores clássicos da história do cinema: Lawrence da Arábia.", "Essa história aconteceu durante a Primeira Guerra Mundial e foi retratada em um dos maiores clássicos da história do cinema: Lórens da Arábia."]
+  ]},
+  {"id": "s2", "title": "O Oriente Médio antes da divisão", "pre": 1.0, "post": 1.2, "lines": [
+   ["rocha", "Para entender essa história, precisamos voltar ao início do século XX. Em 1914, grande parte do Oriente Médio estava sob o domínio do Império Otomano, uma potência que controlava territórios em diferentes continentes.", "Para entender essa história, precisamos voltar ao início do século vinte. Em mil novecentos e catorze, grande parte do Oriente Médio estava sob o domínio do Império Otomano, uma potência que controlava territórios em diferentes continentes."],
+   ["lobao", "Com o início da Primeira Guerra Mundial, o Império Otomano se aliou às Potências Centrais, tornando-se inimigo dos britânicos e franceses. O Oriente Médio passou a ocupar uma posição estratégica no conflito."]
+  ]},
+  {"id": "s3", "title": "Quem foi Lawrence da Arábia?", "pre": 0.8, "post": 1.0, "lines": [
+   ["lobao", "É nesse contexto que aparece Thomas Edward Lawrence, um oficial britânico que ficou conhecido mundialmente como Lawrence da Arábia.", "É nesse contexto que aparece Tômas Éduard Lórens, um oficial britânico que ficou conhecido mundialmente como Lórens da Arábia."],
+   ["rocha", "Lawrence participou da Revolta Árabe de 1916, colaborando com lideranças árabes, especialmente o emir Faisal, na luta contra o domínio otomano.", "Lórens participou da Revolta Árabe de mil novecentos e dezesseis, colaborando com lideranças árabes, especialmente o emir Fáissal, na luta contra o domínio otomano."],
+   ["lobao", "Os britânicos buscavam enfraquecer seus inimigos, enquanto lideranças árabes aspiravam à independência. As negociações entre britânicos e árabes alimentavam a expectativa de formação de um Estado árabe independente."]
+  ]},
+  {"id": "s4", "title": "O acordo secreto", "pre": 1.4, "post": 1.4, "lines": [
+   ["rocha", "Mas, enquanto a revolta árabe avançava, uma negociação secreta acontecia nos bastidores da guerra."],
+   ["lobao", "Em 1916, o britânico Mark Sykes e o francês François Georges-Picot negociaram um acordo que previa a divisão de áreas do Oriente Médio em zonas de controle e influência.", "Em mil novecentos e dezesseis, o britânico Márk Sáiks e o francês Fransuá Jórj Picô negociaram um acordo que previa a divisão de áreas do Oriente Médio em zonas de controle e influência."],
+   ["rocha", "O chamado Acordo Sykes-Picot foi negociado com o consentimento da Rússia czarista e contrariava importantes expectativas de independência árabe.", "O chamado Acordo Sáiks-Picô foi negociado com o consentimento da Rússia czarista e contrariava importantes expectativas de independência árabe."],
+   ["lobao", "Enquanto muitos árabes acreditavam estar lutando pela própria liberdade, as potências europeias planejavam ampliar sua influência sobre a região."]
+  ]},
+  {"id": "s5", "title": "Promessas contraditórias", "pre": 0.8, "post": 1.0, "lines": [
+   ["lobao", "E a situação era ainda mais complexa. Os britânicos estabeleceram compromissos diplomáticos que alimentavam expectativas diferentes sobre o futuro da região."],
+   ["rocha", "Entre 1915 e 1916, a correspondência Hussein-McMahon tratou da possibilidade de independência árabe, embora os limites territoriais dessas promessas fossem controversos.", "Entre mil novecentos e quinze e mil novecentos e dezesseis, a correspondência Husséin Mac-Máhon tratou da possibilidade de independência árabe, embora os limites territoriais dessas promessas fossem controversos."],
+   ["lobao", "Em 1917, a Declaração Balfour manifestou o apoio britânico ao estabelecimento de um lar nacional para o povo judeu na Palestina, afirmando também que os direitos civis e religiosos das comunidades não judaicas existentes deveriam ser preservados.", "Em mil novecentos e dezessete, a Declaração Bálfur manifestou o apoio britânico ao estabelecimento de um lar nacional para o povo judeu na Palestina, afirmando também que os direitos civis e religiosos das comunidades não judaicas existentes deveriam ser preservados."],
+   ["rocha", "Esses compromissos, associados aos interesses imperialistas e às diferentes aspirações nacionais, ajudaram a construir um cenário de profundas disputas políticas."]
+  ]},
+  {"id": "s6", "title": "O nascimento de novas fronteiras", "pre": 0.8, "post": 1.4, "lines": [
+   ["rocha", "Com o fim da Primeira Guerra Mundial, em 1918, e a posterior dissolução do Império Otomano, uma nova organização territorial começou a ser consolidada.", "Com o fim da Primeira Guerra Mundial, em mil novecentos e dezoito, e a posterior dissolução do Império Otomano, uma nova organização territorial começou a ser consolidada."],
+   ["lobao", "Na Conferência de San Remo, em 1920, foram definidas importantes decisões sobre a administração dos antigos territórios otomanos, posteriormente formalizadas pelo sistema de mandatos da Liga das Nações.", "Na Conferência de San Rêmo, em mil novecentos e vinte, foram definidas importantes decisões sobre a administração dos antigos territórios otomanos, posteriormente formalizadas pelo sistema de mandatos da Liga das Nações."],
+   ["rocha", "A França passou a administrar a Síria e o Líbano. O Reino Unido assumiu a administração do Iraque e da Palestina, incluindo a área que seria administrada separadamente como Transjordânia."],
+   ["lobao", "Essas fronteiras não surgiram exclusivamente do Acordo Sykes-Picot. Elas também resultaram de negociações posteriores, conflitos, interesses locais e decisões internacionais.", "Essas fronteiras não surgiram exclusivamente do Acordo Sáiks-Picô. Elas também resultaram de negociações posteriores, conflitos, interesses locais e decisões internacionais."]
+  ]},
+  {"id": "s7", "title": "As consequências geopolíticas", "pre": 0.8, "post": 1.2, "lines": [
+   ["lobao", "Quando analisamos o Oriente Médio atual, percebemos como a formação das fronteiras influenciou a organização política, territorial e cultural da região."],
+   ["rocha", "Diferentes povos, comunidades religiosas e identidades nacionais passaram a compartilhar territórios organizados em novos Estados. Um exemplo importante é o povo curdo, distribuído principalmente entre Turquia, Síria, Iraque e Irã."],
+   ["lobao", "Mas atenção: seria um erro atribuir todos os conflitos contemporâneos exclusivamente à divisão territorial realizada pelas potências europeias."],
+   ["rocha", "Questões nacionais, disputas territoriais, interesses econômicos, petróleo, intervenções estrangeiras e acontecimentos posteriores também ajudam a explicar a complexidade geopolítica do Oriente Médio."]
+  ]},
+  {"id": "s8", "title": "O cinema como ferramenta", "pre": 1.0, "post": 3.4, "lines": [
+   ["rocha", "Lawrence da Arábia é muito mais do que um clássico do cinema. O filme nos permite refletir sobre imperialismo, nacionalismo, interesses estratégicos e disputas territoriais.", "Lórens da Arábia é muito mais do que um clássico do cinema. O filme nos permite refletir sobre imperialismo, nacionalismo, interesses estratégicos e disputas territoriais."],
+   ["lobao", "Embora seja uma dramatização cinematográfica e não um registro histórico completamente fiel, ele é uma excelente porta de entrada para compreender as transformações geopolíticas do Oriente Médio."],
+   ["rocha", "Quando observamos um mapa, não estamos vendo apenas linhas."],
+   ["lobao", "Estamos vendo histórias, interesses, disputas de poder e o destino de milhões de pessoas."]
+  ]},
+  {"id": "s9", "title": "Encerramento", "pre": 0.8, "post": 4.0, "lines": [
+   ["lobao", "Eu sou o professor Lobão."],
+   ["rocha", "E eu sou o professor Rocha."],
+   ["lobao", "Se você gosta de entender a história por trás dos mapas, inscreva-se no nosso canal."],
+   ["rocha", "Compartilhe este vídeo e venha aprender Geografia com a gente."]
+  ]},
+  {"id": "s10", "title": "Créditos e fontes", "pre": 0, "post": 12.0, "lines": []}
+ ]
+}

@@ -1,0 +1,20 @@
+# Pacotes instalados (npm install recria)
+node_modules/
+
+# Modelo de voz Kokoro (~350 MB, baixado dos releases do kokoro-onnx; ver README)
+assets/models/
+
+# Dados geográficos brutos baixados (prep_geo.py usa; as camadas processadas estão em public/geo)
+assets/data/
+
+# Saídas renderizadas / geradas (npm run render, npm run thumb, export_deliverables.py)
+out/*.mp4
+out/*.png
+out/narracao/
+
+# Diversos
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
